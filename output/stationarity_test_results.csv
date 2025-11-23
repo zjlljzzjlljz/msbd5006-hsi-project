@@ -1,0 +1,5 @@
+Series,ADF_stat,ADF_pval,ADF_conclusion,KPSS_stat,KPSS_pval,KPSS_conclusion
+Closing Price,-2.0192096314149275,0.27821437593756737,Non-Stationary,0.564592713607425,0.01,Non-Stationary
+Returns,-43.50885770308432,0.0,Stationary,0.1606062636074553,0.1,Stationary
+Log Returns,-43.542322883873744,0.0,Stationary,0.14891233883307511,0.1,Stationary
+First Difference,-43.80513738957031,0.0,Stationary,0.15709592092157434,0.1,Stationary

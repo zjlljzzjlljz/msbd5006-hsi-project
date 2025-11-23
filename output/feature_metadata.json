@@ -1,0 +1,18 @@
+{
+  "total_rows": 1726,
+  "start_date": "2018-10-24",
+  "end_date": "2025-10-28",
+  "feature_count": 71,
+  "targets": [
+    "Target_Return_1d",
+    "Target_Direction",
+    "Target_Volatility"
+  ],
+  "external_features": [
+    "USDHKD",
+    "HSCEI",
+    "SP500",
+    "VIX",
+    "US10Y"
+  ]
+}
